@@ -1,1 +1,0 @@
-Side bar? What does this do?
