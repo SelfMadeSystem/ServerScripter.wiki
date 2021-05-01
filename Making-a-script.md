@@ -24,4 +24,14 @@ This happens when either the server is being reloaded (velocity), or the plugin 
 
 # Registering Commands
 
-Note: WIP
+## Spigot
+
+To register a command with my plugin on Spigot, you must create an object that implements either `org.bukkit.command.CommandExecutor` or `org.bukkit.command.TabExecutor` for completions and implement their methods (`public boolean onCommand(CommandSender sender, Command command, String label, String[] args)` and/or `public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args)`.
+
+This is where I should probably recode my stuff, but eh idc enough to. It works and it's easy. You must now create a new `uwu.smsgamer.serverscripter.spigot.utils.ScriptCommand` with the arguments `String name, String description, String usageMessage, List<String> aliases, CommandExecutor executor, TabCompleter tabCompleter` (last 2 are optional but I recommend still adding the executor now).
+
+You can then do whatever you want with that object (you can set its command executor, tab completer, or do stuff with the `org.bukkit.command.Command` object as this one extends that).
+
+Once you're done doing all the things you need to do with that, you can now call `ScriptCommand.registerCommand(Command command)` with the object you created as the argument.
+
+To see how to do this for your language, please take a look at the [examples](https://github.com/True-cc/ServerScripter/tree/master/Examples)
