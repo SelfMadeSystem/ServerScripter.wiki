@@ -4,6 +4,8 @@
 
 [Installation](Installation)
 
+[Make a script](https://github.com/True-cc/ServerScripter/wiki/Making-a-script)
+
 # For Java Developers
 
 [Making an addon](Making-an-addon)
