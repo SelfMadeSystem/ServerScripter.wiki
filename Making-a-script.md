@@ -35,3 +35,35 @@ You can then do whatever you want with that object (you can set its command exec
 Once you're done doing all the things you need to do with that, you can now call `ScriptCommand.registerCommand(Command command)` with the object you created as the argument.
 
 To see how to do this for your language, please take a look at the [examples](https://github.com/True-cc/ServerScripter/tree/master/Examples)
+
+## BungeeCord
+
+Similar process.
+
+Note: WIP
+
+## Velocity
+
+No API with the Velocity base as I didn't think it was necessary. You can use velocity's built-in API to do this. Take a look at [this python script](https://github.com/True-cc/ServerScripter/tree/master/Examples/Python/Velocity/test.py)
+
+Note: WIP
+
+# Registering Event Listeners
+
+## Spigot
+
+Similar process to registering commands.
+
+Note: WIP
+
+## BungeeCord
+
+Similar process to registering commands.
+
+Note: WIP
+
+## Velocity
+
+Similar process to registering commands.
+
+Note: WIP
